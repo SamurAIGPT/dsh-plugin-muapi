@@ -1,0 +1,9 @@
+# Bundle patch declared by `dsh.bundle.patch` in package.json. `dsh plugin add`
+# reconciles this package into `dsh.profile.bundles`; the profile boot applies
+# this layer automatically, no manual cordis.patch.yml edit needed.
+- insert:
+    - id: dsh-plugin-muapi
+      name: '@dsh-plugin/dsh-plugin-muapi'
+      config:
+        tool:
+          enabled: true
